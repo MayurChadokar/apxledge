@@ -6,6 +6,12 @@ import "./globals.css";
 export const metadata = {
     title: "ApTaxLedger Solution",
     description: "Your accounting and tax solutions provider",
+    icons: {
+        icon: '/assets/logo.png',
+    },
+    verification: {
+        google: 'ZaT2-hEi4Xq3CckJ8Q2dd8yP7d1TYgNgtthwZwxwbQs',
+    },
 };
 
 export const viewport = {
